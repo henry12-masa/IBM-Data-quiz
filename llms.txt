@@ -1,0 +1,41 @@
+# Tableau・IBMデータ分析資格クイズ
+
+> 「Tableau・IBMデータ分析資格クイズ」は、全720問を収録したブラウザで遊べる無料のクイズサイトです。会員登録やアプリのインストールは不要で、スマートフォン・パソコンのどちらからでもすぐに挑戦できます。Tableau Certified Data Analyst、Tableau Certified Consultant、IBM Data Analyst、IBM Data Scienceの対策クイズ。各カテゴリ180問から50問ランダム出題。
+
+- 収録問題数: 720問
+- 形式: 選択式クイズ（ブラウザで動作・無料・登録不要）
+
+## ページ
+
+- [Tableau・IBMデータ分析資格クイズ](https://ibm-data-quiz.vercel.app/): Tableau Certified Data Analyst、Tableau Certified Consultant、IBM Data Analyst、IBM Data Scienceの対策クイズ。各カテゴリ180問から50問ランダム出題。
+
+## 例題
+
+- Q. 【IBM Data Analyst Professional Certificate】第1問：IBM Data Analyst Professional CertificateでExcel基礎を確認する主な目的はどれですか？
+  - 選択肢: Excel基礎を使ってデータの意味を正しく判断する / 元データを確認せずに結論を固定する / すべての値を手作業で書き換える / 外れ値や欠損値を常に無条件で削除する
+  - 正解: Excel基礎を使ってデータの意味を正しく判断する（Excel基礎は、目的・粒度・品質・共有範囲を確認して使うことが重要です。）
+- Q. 【IBM Data Analyst Professional Certificate】第32問：IBM Data Analyst Professional Certificateの試験対策で記述統計に関する正しい説明はどれですか？
+  - 選択肢: 権限や共有範囲を考えず全員に公開する / 記述統計を目的に合わせて設計・検証する / すべての値を手作業で書き換える / 外れ値や欠損値を常に無条件で削除する
+  - 正解: 記述統計を目的に合わせて設計・検証する（記述統計は、目的・粒度・品質・共有範囲を確認して使うことが重要です。）
+- Q. 【IBM Data Analyst Professional Certificate】第63問：IBM Data Analyst Professional CertificateでMatplotlibを使う場面として最も適切なものはどれですか？
+  - 選択肢: 権限や共有範囲を考えず全員に公開する / サンプル数や条件を無視して一般化する / Matplotlibにより再現性と説明可能性を高める / 外れ値や欠損値を常に無条件で削除する
+  - 正解: Matplotlibにより再現性と説明可能性を高める（Matplotlibは、目的・粒度・品質・共有範囲を確認して使うことが重要です。）
+- Q. 【IBM Data Analyst Professional Certificate】第94問：IBM Data Analyst Professional Certificateの実務でJOINを扱うとき、最初に確認すべきことはどれですか？
+  - 選択肢: 権限や共有範囲を考えず全員に公開する / サンプル数や条件を無視して一般化する / 見た目だけを優先して根拠を確認しない / JOINの前提条件と粒度を確認してから分析する
+  - 正解: JOINの前提条件と粒度を確認してから分析する（JOINは、目的・粒度・品質・共有範囲を確認して使うことが重要です。）
+- Q. 【IBM Data Analyst Professional Certificate】第125問：IBM Data Analyst Professional Certificateで外れ値確認の品質を高めるために有効な対応はどれですか？
+  - 選択肢: 外れ値確認を使ってデータの意味を正しく判断する / サンプル数や条件を無視して一般化する / 見た目だけを優先して根拠を確認しない / 元データを確認せずに結論を固定する
+  - 正解: 外れ値確認を使ってデータの意味を正しく判断する（外れ値確認は、目的・粒度・品質・共有範囲を確認して使うことが重要です。）
+
+## よくある質問
+
+- 「Tableau・IBMデータ分析資格クイズ」は無料で使えますか？
+  - はい。すべての問題を無料で解けます。会員登録やアプリのインストールも必要ありません。
+- 問題は何問ありますか？
+  - 全720問を収録しています（4つの問題セット）。
+- スマートフォンでも解けますか？
+  - はい。スマートフォン・タブレット・パソコンのブラウザに対応しています。
+
+最終更新: 2026-12-05
+
+<!-- aio-generated -->
